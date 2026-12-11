@@ -1,0 +1,24 @@
+-- The Streamlit app reads the Recall.ai API key from a Snowflake secret
+-- via _snowflake.get_generic_secret_string(...). Never commit the key itself.
+-- Fill in your own values; names below are examples.
+
+USE SCHEMA AI_DISCOVERY_DEMO.DEMO;
+
+CREATE OR REPLACE SECRET RECALL_API_KEY_SECRET
+  TYPE = GENERIC_STRING
+  SECRET_STRING = '<your-recall-api-key>';
+
+CREATE OR REPLACE NETWORK RULE RECALL_API_RULE
+  MODE = EGRESS
+  TYPE = HOST_PORT
+  VALUE_LIST = ('<your-recall-region>.recall.ai');
+
+CREATE OR REPLACE EXTERNAL ACCESS INTEGRATION RECALL_ACCESS_INTEGRATION
+  ALLOWED_NETWORK_RULES = (RECALL_API_RULE)
+  ALLOWED_AUTHENTICATION_SECRETS = (RECALL_API_KEY_SECRET)
+  ENABLED = TRUE;
+
+-- Attach to the Streamlit app, e.g.:
+-- ALTER STREAMLIT AI_DISCOVERY_DEMO.DEMO.AI_DISCOVERY_DEMO SET
+--   EXTERNAL_ACCESS_INTEGRATIONS = (RECALL_ACCESS_INTEGRATION)
+--   SECRETS = ('recall_key' = AI_DISCOVERY_DEMO.DEMO.RECALL_API_KEY_SECRET);
