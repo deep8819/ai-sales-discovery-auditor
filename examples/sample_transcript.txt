@@ -1,0 +1,18 @@
+[Fictional transcript for demonstration. All people and companies are invented.]
+
+Deepak (Sales): Thanks for making time again, Ananya. Last time we talked about forecasting. Can you walk me through how the forecast comes together today?
+Ananya (Kestrel Freight): Sure. Every Friday each manager exports their pipeline from the CRM into a spreadsheet, and my team stitches it together. It takes most of Friday.
+Deepak (Sales): And how accurate has that been?
+Ananya (Kestrel Freight): Honestly, not great. Last quarter we committed 42 crore and landed 36. That was the second miss in a row, and the board noticed.
+Deepak (Sales): That's a big gap. Why do you think the numbers drift so much?
+Ananya (Kestrel Freight): Part of it is reps not updating stages. Deals sit in "negotiation" for weeks after they've gone quiet.
+Deepak (Sales): I imagine that's also why leadership froze hiring until the forecast is reliable?
+Ananya (Kestrel Freight): Hmm, there's a hiring discussion going on, yes. I wouldn't say it's only because of the forecast.
+Deepak (Sales): Understood. And your managers, I'd guess they're spending a lot of time on reporting instead of coaching?
+Ananya (Kestrel Freight): Some of them, maybe. I haven't really looked at that.
+Deepak (Sales): If the forecast were within five percent, what would that be worth to you?
+Ananya (Kestrel Freight): I'd have to think about it. It would definitely make the board meeting easier.
+Deepak (Sales): Who else would be involved in evaluating something like this?
+Ananya (Kestrel Freight): Our CFO, Vikram, would need to sign off on anything over budget. And IT will want a security review.
+Deepak (Sales): Is there a date you're working towards?
+Ananya (Kestrel Freight): The next board meeting is in March. I'd like a better story by then.
