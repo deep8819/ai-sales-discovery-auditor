@@ -161,9 +161,15 @@ Snowflake Secrets & External Access Integrations · Recall.ai · Python
 
 ## About me
 
-I'm **Deepak**, a sales and solution engineering professional and **SnowPro Core** certified. I built
-Pramāṇa to tackle a problem I lived with in pre-sales: deals that move forward on discovery
-nobody actually confirmed. It is also how I build and demo AI on modern data platforms. I start from
-the buyer's problem, design the data model around how sellers actually work, and ship something a sales leader can use.
+**Deepak Ritti** · 10+ years in enterprise sales · SnowPro Core Certified · DataCamp Associate Data Engineer
 
-🌐 [pramanaa.app](https://pramanaa.app) · ✉️ deepak@pramanaa.app
+I spent over a decade in enterprise sales, on deals from $8K SaaS contracts to a $0.2M multi-year
+cybersecurity engagement. At every company, pipeline reviews had the same blind spot: they couldn't tell which
+deals were real, because reps filled in qualification fields the customer had never actually confirmed.
+
+So I moved into the technical side. I earned the SnowPro Core certification, the DataCamp Associate Data
+Engineer certification and five Snowflake hands-on badges, and started building the tool I always wanted
+as a seller. This auditor came first. The same idea now drives **Kaira**, an evidence-based CRM
+grounded in those 10 years of watching what actually goes wrong in enterprise sales.
+
+🌐 [pramanaa.app](https://pramanaa.app/#about) · 💼 [LinkedIn](https://www.linkedin.com/in/deepakritti/) · ✉️ deepak@pramanaa.app
