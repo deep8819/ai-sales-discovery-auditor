@@ -5,6 +5,9 @@
 > what the customer **confirmed**, what is still the seller's **hypothesis**, and what is **missing**,
 > before a deal moves forward.
 
+> **This is the AI Discovery Auditor at the core of [Kaira](https://pramanaa.app), an evidence-based sales CRM.**
+> Kaira draws its deal conclusions from these audits: a deal's status rests on what the customer actually confirmed.
+
 Built natively on **Snowflake**: Streamlit in Snowflake for the app, Snowflake Cortex (Claude) for the evaluation,
 and Snowflake tables for every piece of evidence.
 
@@ -169,7 +172,8 @@ deals were real, because reps filled in qualification fields the customer had ne
 
 So I moved into the technical side. I earned the SnowPro Core certification, the DataCamp Associate Data
 Engineer certification and five Snowflake hands-on badges, and started building the tool I always wanted
-as a seller. This auditor came first. The same idea now drives **Kaira**, an evidence-based CRM
-grounded in those 10 years of watching what actually goes wrong in enterprise sales.
+as a seller. This auditor is the foundation of **Kaira**, an evidence-based sales CRM grounded in those
+10 years of watching what actually goes wrong in enterprise sales. Kaira uses the auditor's verdicts to
+reach its conclusions about each deal.
 
 🌐 [pramanaa.app](https://pramanaa.app/#about) · 💼 [LinkedIn](https://www.linkedin.com/in/deepakritti/) · ✉️ deepak@pramanaa.app
